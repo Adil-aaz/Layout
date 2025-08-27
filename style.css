@@ -1,0 +1,844 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ 
+ }
+
+body {
+    margin: 0;
+    background-color: black;
+    font-family: "Sen", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal; /* Исправлено 'weight' */
+    font-style: normal;
+    color: #fff;
+    width: 100%; /* Уберите фиксированную ширину */
+    max-width: 1440px; /* Ограничение */
+    margin-left: auto;
+    margin-right: auto;
+}
+header {
+    position: relative;
+
+}
+
+.header-line {
+    padding: 2.5%;
+    margin-left: 5%;
+    margin-right: 5%;
+    height: auto;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.0);
+    max-width: 1440px;
+}
+
+.logo {
+    
+    color: #fff;
+    margin: 0 ;
+    
+}
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto; 
+    
+
+}
+.intro, .banner-content, .header-line {
+    max-width: 100vw;
+    overflow: hidden;
+}
+
+
+
+/* Новый контейнер для баннера */
+.banner-container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; /* Минимальная высота на всю высоту экрана */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: black; /* Для единообразия фона */
+}
+
+.banner-content {
+    width: 70%;
+    height: auto;
+    position: relative;
+    max-width: 1000px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрирование содержимого */
+}
+
+.profile-img {
+    width: 50%;
+    height: auto;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    object-fit: cover;
+    max-width: 750px;
+}
+
+.intro-text {
+    margin-top: 2%;
+    z-index: 2;
+    position: relative;
+    max-width: 738px;
+    padding-bottom: 2%;
+}
+
+.intro-text h1 {
+    font-size: 5vw;
+    line-height: 1.2;
+    margin-bottom: 2%;
+}
+
+.intro-text p {
+    font-size: 1.25vw;
+    width: 100%;
+    height: auto;
+}
+
+/* Остальные стили остаются без изменений, если они не конфликтуют */
+ .intro-text h1 span {
+    color: cadetblue;
+ }
+
+
+ .nav-list {
+    gap: 50px;
+    font-size: 16px;
+    text-decoration: none;
+    display: flex;
+    list-style: none;
+    margin-right: 71px;
+    transition: color 0.3s ease;
+    
+ }
+ .nav-list li a {
+    color: cadetblue;
+    text-decoration: none;
+    font-weight: bold;
+    
+ }
+ .nav-list :hover {
+   color: #fff;
+ 
+ }
+ .nav-list li::after {
+    content: ''; 
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #8a2be2; 
+    transform: scaleX(0); 
+    transform-origin: right;
+    transition: transform 0.3s ease; 
+}
+
+.nav-list li:hover::after {
+    transform: scaleX(1); 
+    transform-origin: left; 
+}
+
+
+.section-title {
+    font-size: 16px;
+    margin-left: 72px;
+    color: #7a7a7a;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.main-heading {
+    margin-left: 72px;
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.main1, .experience-section, .main_Sk {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    height: auto;
+}
+
+.experience-cards {
+    margin-left: 0;
+    margin-top: 2%;
+    gap: 5%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.experience-card {
+    background-color: #000000;
+    height: auto;
+    width: 30%;
+    min-width: 300px;
+    margin-bottom: 5%;
+}
+
+.experience-number {
+    font-size: 141px;
+    color: #827e7e;
+    margin-bottom: 10px;
+}
+
+.company-name {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.google {
+    color: #34a853; 
+}
+
+.facebook {
+    color: #4267b2; 
+}
+
+.dribbble {
+    color: #ea4c89; 
+}
+
+.description {
+    color: #b0b0b0;
+    font-size: 16px;
+    margin-top: 22px;
+    line-height: 1.5;
+}
+.Philosophy-section {
+    width: 720px;
+    position: relative;
+    height: 600px;
+    background-color: #FFF3E4;
+    justify-content: start;
+  
+
+}
+.Philosophy-text {
+    padding-top: 120px;
+    padding-left: 72px;
+    justify-content: start;
+}
+.p_title {
+    font-size: 55px;
+    font-style: bold;
+    color: #000000;
+    margin-bottom: 24px;
+}
+.P_description {
+    font-size: 18px;
+    color: rgba(91, 104, 118, 1);
+    margin-bottom: 134px;
+}
+.M_p {
+    font-size: 16px;
+    color: #000000;
+    display: inline-block;
+    position: relative;
+}
+.M_p::after {
+    content: ""; 
+    display: block; 
+    width: 100%; 
+    height: 2px; 
+    background-color: #000000; 
+    position: absolute; 
+    bottom: -5px; 
+    left: 0;
+}
+.ball {
+    width: 720px;
+    height: 600px;
+    margin-left: 720px;
+    position: absolute;
+}
+/*skills*/
+.main_Sk {
+    justify-content: start;
+    display: flex;
+    align-items: start;
+    width: 1440px;
+    height: 664px;
+    background-color: #000000;
+    padding-top: 120px;
+}
+.skill {
+    margin-left: 72px;
+    margin-bottom: 319px;
+    margin-right: 103px;
+    letter-spacing: 0.8px;
+
+}
+.skill-text {
+    margin-bottom: 24px;
+    font-size: 55px;
+    text-decoration: bold;
+}
+.s_p {
+  color: rgba(132, 145, 160, 1);
+  font-size: 18px;
+  width: 368px;
+  height: 135px;
+}
+.Design-card img {
+    margin-bottom: 24px;
+    justify-content: start;
+    align-items: start;
+}
+.Design-card {
+    gap: 72px;
+   padding: 10px;
+   width: 416px;
+   height: 176px;
+   margin-bottom: 48px;
+}
+.Design-section {
+    display: flex;
+
+}
+.none {
+    background-color: #000000;
+    width: 1440px;
+    height: 140px;
+}
+
+
+/*My project*/
+
+.Project_main {
+    width: 1440px;
+    height: 2201px;
+}
+.projects {
+    
+    display: flex;
+    gap: 24px; 
+    padding: 20px;
+}
+.Project_class {
+    width: 620px;
+    height: auto;
+    
+    margin-bottom: 80px;
+
+
+}
+.Project-title {
+ font-size: 16px;
+ color: #7a7a7a;
+ margin-bottom: 12px;
+ text-transform: uppercase;
+ letter-spacing: 2px;
+}
+.description-project {
+    font-size: 55px;
+    font-weight: bold;
+    margin-right: 70px;
+    border-bottom: 80px;
+}
+
+
+.project-card {
+    background-color: #1a1a1a; 
+    margin-top: 25px;
+    width: 636px;
+    height: 830px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease; 
+}
+.projects-section {
+    margin-top: 80px;
+    margin-left: 72px;
+    margin-bottom: 152px;
+    
+}
+.projects-section-2 {
+    padding-top: 20px;
+    height: 1684px;
+}
+
+.project-card:hover {
+    transform: scale(1.05); 
+}
+
+
+.project-card img {
+    width: 636px;
+    height: 620px;
+    
+}
+
+
+.card-content {
+    padding: 20px;
+    margin-left: 32px;
+    margin-right: 32px;
+    color: white;
+}
+
+.card-content h3 {
+    margin: 0 0 10px;
+    margin-top: 40px;
+    font-size: 24px;
+    color: #ffffff;
+}
+
+
+.card-content p {
+    margin-top: 13px;
+    margin-bottom: 40px;
+    font: size 18px;
+    color: rgba(132, 145, 160, 1);
+}
+.Project_button {
+    padding: 20px 40px;
+    margin-top: 1820px;
+    position: absolute;
+    font-size: 20px;
+    margin-left: 927px;
+    margin-bottom: 231px;
+    margin-right: 267px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    border: 2px solid #7e3ff2; 
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+   
+}
+.Project_button:hover {
+    background-color: #7e3ff2;
+    color: #000;
+}
+
+/*dribble */
+
+.Dribble {
+    height: 1248px;
+    width: 1440px;
+    
+}
+.Dribble-class {
+    margin-left: 182px;
+    margin-right: auto;
+    margin-top: 120px;
+    margin-bottom: 120px;
+}
+.Dribble-text {
+margin-bottom: 120px;
+}
+.d_p {
+   font-size: 18px;
+   color: #ffffff;
+   display: inline-block;
+   position: relative;
+}
+.d_p::after {
+content: ""; 
+display: block; 
+width: 100%; 
+height: 2px; 
+background-color:  rgba(132, 145, 160, 1);
+position: absolute; 
+bottom: -5px; 
+left: 0;
+}
+.d_pp {
+    color: rgba(132, 145, 160, 1);
+    font-size: 18px;
+    margin-bottom: 40px;
+    margin-top: 24px;
+}
+.D_img {
+    width: 1076px;
+    height: 676px;
+
+}
+
+/*about me*/
+
+.abaut-section {
+    display: block;
+    margin-left: 732px;
+
+
+}
+.abaut_me {
+    width: 1440px;
+    height: 2722px;
+}
+.abaut-text {
+   
+    width: 588px;
+    height: 278px;
+    position: absolute;
+    margin-left: 72px;
+    margin-right: 72px;
+    margin-top: 120px;
+}
+
+.about-card {
+    width: 636px;
+    height: 790px;
+    font-weight: bold;
+    border: 2px solid #696969; 
+    background-color: transparent;
+    cursor: pointer;
+    position: relative;
+    margin-bottom: 120px;
+    margin-top: 120px;
+
+}
+.abaut-content h3 {
+    font-size: 24px;
+    color: #fff;
+    padding: 64px;
+}
+.abaut-content p {
+ padding: 64px;
+ color: rgb(105, 105, 105);
+ gap: 10px;
+}
+/*Photography*/
+.Photography_main {
+    width: 1440px;
+    height: 959px;
+
+}
+.Photo-text {
+    
+    margin-left: 72px;
+    margin-right: 72px;
+    margin-top: 120px;
+
+}
+ .Photo-text p {
+    margin-bottom: 64px;
+ }
+ .photo_class_button {
+   
+
+    margin-left: 72px;
+    margin-top: 64px;
+    margin-bottom: 40px;
+
+ }
+ .Photo-button {
+    gap: 50px;
+    margin-top: 64px;
+    font-size: 18px;
+    justify-content: center;
+    padding: 12px 16px;
+   margin-right: 24px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    border: 2px solid rgba(82, 33, 230, 1); 
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 40px;
+    
+ }
+  .Photo-button:hover {
+    background-color: rgba(82, 33, 230, 1);
+    color: #000;
+  }
+  .Photography_img {
+    gap: 24px;
+    display: flex;
+    justify-content: center;
+    margin-right: 72px;
+    margin-top: 64px;
+    margin-left: 72px;
+    margin-right: 24px;
+
+  }
+  .Photography_img img {
+  width: 306px;
+  height: 402px;
+  
+  }
+/*contacts*/
+
+.contacts {
+    width: 1440px;
+    height: 731px;
+
+}
+.contacts_text {
+    margin-top: px;
+    margin-left: 182px;
+    margin-right: 24px;
+    position: absolute;
+    width: 526px;
+    height: 144px;
+}
+.form-section {
+    
+    margin-bottom: 120px;
+}
+ .form_conteiner {
+   
+    width: 526px;
+    height: 491px;
+    margin-left: 732px;
+    margin-right: 182px;
+    margin-top: 120px;
+    margin-bottom: 120px;
+  
+ }
+ label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 8px;
+ }
+ input, textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(24, 24, 35, 1); /* Цвет поля ввода */
+    border: none;
+    border-radius: 2px;
+    font-size: 16px;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #6c6c6c; /* Цвет плейсхолдера */
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #4a4a4a; /* Контур при фокусе */
+}
+
+button {
+    width: 100%;
+    height: 75px;;
+    padding: 14px;
+    background: linear-gradient(90deg, rgba(82, 33, 230, 1), #7B68EE); /* Градиент кнопки */
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9; /* Легкий эффект затемнения при наведении */
+
+}
+
+button:active {
+    transform: scale(0.98); /* Нажатие уменьшает кнопку */
+}
+
+/*FOOTER*/ НОКОНЕЦТА БЛЯЯЯЯЯЯ
+
+
+.footer {
+    background-color: rgb(59, 59, 70); /* Цвет футера */
+    width: 1440px;
+    width: 422px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    
+    
+}
+.f_main {
+    width: 426px;
+    height: auto;
+    position: absolute;
+    background-color: rgb(52, 52, 255); /* Цвет футера */
+  
+}
+
+
+.footer-left {
+    width: 426px;
+    height: auto;
+    position: absolute;
+    background-color: rgb(59, 59, 70); /* Цвет футера */
+  
+}
+.footer-right {
+    margin-left: 842px;
+    margin-top: 80px;
+    position: absolute;
+    width: 196px;
+    height: 192px;
+   
+}
+.footer-right2 {
+    margin-left: 1062px;
+    margin-top: 80px;
+    position: absolute;
+    width: 196px;
+    height: 192px;
+}
+.footer-left h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px; /* Расстояние между иконками */
+    padding-bottom: 142px;
+    margin-left: 72px;
+    margin-top: 32px;
+    margin-left: 72px;
+    margin-top: 32px;
+    gap: 16px;
+    
+}
+.logo2 {
+    margin-left: 72px;
+    margin-top: 80px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+   
+}
+
+.footer-right ul {
+    list-style: none;
+    padding: 20px  ;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+   
+}
+
+.footer-right ul li a {
+    text-decoration: none;
+    color: #cccccc; /* Цвет ссылок */
+    font-size: 14px;
+}
+
+.footer-right ul li a:hover {
+    color: #ffffff; /* Цвет при наведении */
+}
+
+
+.footer-right2 ul {
+    list-style: none;
+    padding: 20px  ;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+   
+}
+
+.footer-right2 ul li a {
+    text-decoration: none;
+    color: #cccccc; /* Цвет ссылок */
+    font-size: 14px;
+}
+
+.footer-right2 ul li a:hover {
+    color: #ffffff; /* Цвет при наведении */
+}
+
+.footer-bottom {
+    font-size: 12px;
+    color: #707070; /* Цвет для нижней части футера */
+    margin-left: 72px;
+    margin-bottom: 80px;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        background-color:rgb(59, 59, 70); /* Цвет футера */;
+        text-align: center;
+    }
+
+   
+
+    .footer-right ul {
+        flex-direction: row;
+        gap: 20px;
+        margin-top: 20px;
+    }
+}
+.f-m {
+    background-color:rgb(59, 59, 70); /* Цвет футера */;
+}
+@media (max-width: 768px) {
+    .banner-content {
+        width: 100%;
+        margin-left: 0;
+        position: relative;
+
+    }
+
+    .profile-img {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .intro-text {
+        margin-top: 10%;
+        padding-bottom: 10%;
+    }
+
+    .intro-text h1 {
+        font-size: 8vw;
+    }
+
+    .intro-text p {
+        font-size: 2vw;
+    }
+
+    .header-line {
+        flex-direction: column;
+        height: auto;
+        padding: 5%;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 10px;
+        margin-right: 0;
+    }
+
+    .experience-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .experience-card {
+        width: 80%;
+    }
+}
