@@ -60,10 +60,11 @@ header {
 
 
 /* Новый контейнер для баннера */
+/* Новый контейнер для баннера */
 .banner-container {
     position: relative;
     width: 100%;
-    min-height: 100vh; /* Минимальная высота на всю высоту экрана */
+    min-height: 100vh; /* Минимальная высота экрана */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -75,42 +76,37 @@ header {
     width: 70%;
     height: auto;
     position: relative;
-    max-width: 1000px;
-    text-align: center;
+    max-width: 1200px; /* Увеличим максимальную ширину для удобства */
     display: flex;
-    flex-direction: column;
-    align-items: center; /* Центрирование содержимого */
+    align-items: center; /* Вертикальное выравнивание */
+    gap: 40px; /* Расстояние между изображением и текстом */
 }
 
 .profile-img {
-    width: 50%;
+    width: 40%; /* Уменьшим ширину изображения */
     height: auto;
-    margin-top: 2%;
-    margin-bottom: 2%;
     object-fit: cover;
-    max-width: 750px;
+    max-width: 500px; /* Ограничим максимальную ширину */
 }
 
 .intro-text {
-    margin-top: 2%;
-    z-index: 2;
-    position: relative;
-    max-width: 738px;
-    padding-bottom: 2%;
+    width: 50%; /* Ширина текста */
+    margin-top: 0; /* Уберём лишний отступ сверху */
+    padding-bottom: 0;
+    text-align: left; /* Текст выравнивается по левому краю */
 }
 
 .intro-text h1 {
-    font-size: 5vw;
-    line-height: 1.2;
-    margin-bottom: 2%;
+    font-size: 4vw; /* Немного уменьшим для адаптивности */
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
 }
 
 .intro-text p {
-    font-size: 1.25vw;
+    font-size: 1.1vw; /* Уменьшим размер текста */
     width: 100%;
     height: auto;
 }
-
 /* Остальные стили остаются без изменений, если они не конфликтуют */
  .intro-text h1 span {
     color: cadetblue;
@@ -657,7 +653,7 @@ button:active {
     transform: scale(0.98); /* Нажатие уменьшает кнопку */
 }
 
-/*FOOTER*/ НОКОНЕЦТА БЛЯЯЯЯЯЯ
+/*FOOTER*/ 
 
 
 .footer {
@@ -797,24 +793,23 @@ button:active {
 }
 @media (max-width: 768px) {
     .banner-content {
-        width: 100%;
-        margin-left: 0;
-        position: relative;
-
+        flex-direction: column; /* Стек на мобильных */
+        width: 90%;
+        gap: 20px;
     }
 
     .profile-img {
-        width: 100%;
-        margin-right: 0;
+        width: 70%; /* Больше места для изображения на мобильных */
+        max-width: 100%;
     }
 
     .intro-text {
-        margin-top: 10%;
-        padding-bottom: 10%;
+        width: 100%;
+        text-align: center;
     }
 
     .intro-text h1 {
-        font-size: 8vw;
+        font-size: 6vw;
     }
 
     .intro-text p {
